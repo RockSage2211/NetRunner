@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- runner (light blue) -->
+    <path android:fillColor="#FFFFFF" android:pathData="M64,54m-13,0a13,13 0 1,0 26,0a13,13 0 1,0 -26,0" />
+    <path android:fillColor="#A5C8FF" android:pathData="M64,54m-8,0a8,8 0 1,0 16,0a8,8 0 1,0 -16,0" />
+    <!-- chaser (coral) -->
+    <path android:fillColor="#FFFFFF" android:pathData="M40,54m-10,0a10,10 0 1,0 20,0a10,10 0 1,0 -20,0" />
+    <path android:fillColor="#FF8A80" android:pathData="M40,54m-6,0a6,6 0 1,0 12,0a6,6 0 1,0 -12,0" />
+</vector>
